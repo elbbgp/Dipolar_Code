@@ -1,0 +1,24 @@
+#                      Input file                          # 
+#              Comments start with #                      # 
+#          Each input can be separated by ','             # 
+#           input keys are case-sensitive                 # 
+#.........................................................# 
+
+lambda_x=  ,    lambda_y=  , lambda_z=  ,   frequency=     
+
+V_D=     # Height of the potential 
+
+WD=     # Width of the potential 
+
+DD=     # tilt of the potential 
+a11=     #scattering length in Bohr radius
+BEC1.atom.name=  ,   BEC1.atom.mass= ,    BEC1.atom.number=  
+
+Dipolar::dipMoment1=  # Dipole moment of BEC1 in Bohr Magneton  
+
+getIndex1D=   , getIndex2D=     getIndex3D=           
+
+timeInitial=  , timeFinal=   , fileSavingTimeGap=  
+
+Rotating_BEC::Omega = 
+
