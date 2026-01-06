@@ -1,0 +1,33 @@
+#                      Input file                          # 
+#              Comments start with #                      # 
+#          Each input can be separated by ','             # 
+#           input keys are case-sensitive                 # 
+#.........................................................# 
+
+lambda_x=1 ,    lambda_y=2.789, lambda_z=4.263,   frequency= 19     
+V_D=10     # Height of the potential 
+
+WD=0.1     # Width of the potential 
+
+DD=0.0     # tilt of the potential
+
+a11=86     #scattering length in Bohr radius
+
+Height = 10   #  height of the gaussian beam
+
+Ramp = .6805  #  Sweeping rate of the gaussian beam
+
+In_pos = -15    #  Initial position of the gaussian beam
+
+Width = .1748  #  width of the gaussian beam
+
+BEC1.atom.name=Dy  ,   BEC1.atom.mass=164 ,    BEC1.atom.number=80000
+
+Dipolar::dipMoment1=9.93  # Dipole moment of BEC1 in Bohr Magneton  
+
+getIndex1D=0   , getIndex2D=0  ,   getIndex3D=0
+
+timeInitial = 0 , timeFinal=150  , fileSavingTimeGap=0.1
+
+Rotating_BEC::Omega = 0.0
+        
