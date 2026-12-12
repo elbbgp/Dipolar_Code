@@ -1,0 +1,26 @@
+# Ultracold Dipolar Atom Simulations
+
+## Overview
+
+This repository contains a large-scale C++ simulation code for modeling ultracold dipolar atomic systems. The code supports both imaginary-time propagation and real-time dynamics for one- and two-component systems.
+
+Simulations are performed on the Harvard supercomputing cluster to investigate the behavior and dynamics of ultracold dipolar systems.
+
+## Project Modifications
+
+A time-dependent potential barrier was implemented into the existing simulation code, allowing the study of systems subject to a dynamically varying external potential.
+
+## Code Analysis and Optimization
+
+In collaboration with another student, the structure and computational workflow of the existing code were examined to identify potential areas for improving computational efficiency.
+
+Several aspects of the implementation were investigated, with particular attention given to potential computational bottlenecks. The analysis suggested that file-saving operations offered the most viable opportunity for optimization. However, the expected performance improvement was not substantial enough to justify a major implementation change.
+
+Ultimately, the analysis demonstrated that the existing code was already well structured and computationally efficient for its intended applications.
+
+## Computational Environment
+
+- **Language:** C++
+- **Platform:** Harvard supercomputing cluster
+- **Applications:** Imaginary-time propagation and real-time dynamics
+- **Systems:** One- and two-component ultracold dipolar atomic systems
